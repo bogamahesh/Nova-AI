@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Nova AI - Transform your ideas into production-ready apps with AI. Build full-stack applications from plain English in minutes.">
+    <meta name="keywords" content="AI app builder, no-code, app development, web app, mobile app, AI">
+    <meta name="author" content="Nova AI">
+
+    <!-- PWA Meta Tags -->
+    <meta name="theme-color" content="#7c3aed">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Nova AI">
+    <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+    <link rel="manifest" href="manifest.json">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+
+    <title>Nova AI - Imagine It. Build It. Ship It.</title>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="#" class="logo">
+                <span class="logo-icon">✦</span>
+                <span class="logo-text">Nova<span class="logo-badge">AI</span></span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#templates" class="nav-link">Templates</a>
+                <div class="nav-dropdown">
+                    <button class="nav-link dropdown-trigger">Resources <span class="dropdown-arrow">▾</span></button>
+                    <div class="dropdown-menu">
+                        <a href="documentation.html" class="dropdown-item">Documentation</a>
+                        <a href="tutorials.html" class="dropdown-item">Tutorials</a>
+                        <a href="community.html" class="dropdown-item">Community</a>
+                    </div>
+                </div>
+            </div>
+            <a href="signup.html" class="btn btn-primary nav-cta">Get Started</a>
+            <button class="mobile-menu-btn" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <a href="index.html" class="mobile-link">Home</a>
+        <a href="#features" class="mobile-link">Features</a>
+        <a href="#templates" class="mobile-link">Templates</a>
+        <a href="documentation.html" class="mobile-link">Documentation</a>
+        <a href="tutorials.html" class="mobile-link">Tutorials</a>
+        <a href="community.html" class="mobile-link">Community</a>
+        <a href="signup.html" class="btn btn-primary mobile-cta">Get Started</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <div class="hero-aurora"></div>
+            <div class="hero-orb hero-orb-1"></div>
+            <div class="hero-orb hero-orb-2"></div>
+            <div class="hero-orb hero-orb-3"></div>
+            <div class="hero-grid"></div>
+        </div>
+
+        <div class="container hero-content">
+            <!-- Announcement Banner -->
+            <a href="#" class="announcement">
+                <span class="announcement-badge">New</span>
+                <span class="announcement-text">Nova AI Mobile App is now available</span>
+                <span class="announcement-arrow">→</span>
+            </a>
+
+            <!-- Hero Headline -->
+            <h1 class="hero-title">
+                Imagine It. Build It. <span class="gradient-text">Ship It.</span>
+            </h1>
+
+            <p class="hero-subtitle">
+                Build production-ready <span class="typing-text" id="typing-text"></span><span
+                    class="typing-cursor">|</span>
+            </p>
+
+            <!-- Prompt Input -->
+            <div class="prompt-container">
+                <div class="prompt-box">
+                    <textarea class="prompt-input"
+                        placeholder="Describe your dream app... e.g., 'A fitness tracking app with workout plans and progress charts'"></textarea>
+                    <div class="prompt-actions">
+                        <div class="prompt-tools">
+                            <button class="prompt-tool" title="Attach files">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M21.44 11.05l-9.19 9.19a6 6 0 01-8.49-8.49l9.19-9.19a4 4 0 015.66 5.66l-9.2 9.19a2 2 0 01-2.83-2.83l8.49-8.48" />
+                                </svg>
+                            </button>
+                            <button class="prompt-tool" title="Import from URL">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71" />
+                                    <path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71" />
+                                </svg>
+                            </button>
+                        </div>
+                        <button class="btn btn-primary prompt-submit">
+                            <span>Generate App</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Framework Chips -->
+                <div class="framework-chips">
+                    <span class="chip-label">Frameworks:</span>
+                    <button class="chip chip-active">React</button>
+                    <button class="chip">Next.js</button>
+                    <button class="chip">Vue</button>
+                    <button class="chip">Flutter</button>
+                    <button class="chip">HTML/CSS</button>
+                </div>
+            </div>
+
+            <!-- Integrations -->
+            <div class="integrations">
+                <span class="integrations-label">Integrations:</span>
+                <div class="integration-icons">
+                    <div class="integration-icon" title="GitHub">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                        </svg>
+                    </div>
+                    <div class="integration-icon" title="Supabase">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M21.362 9.354H12V.396a.396.396 0 00-.716-.233L2.203 12.424l-.401.562a1.04 1.04 0 00.836 1.659H12v8.959a.396.396 0 00.716.233l9.081-12.261.401-.562a1.04 1.04 0 00-.836-1.66z" />
+                        </svg>
+                    </div>
+                    <div class="integration-icon" title="OpenAI">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M22.282 9.821a5.985 5.985 0 00-.516-4.91 6.046 6.046 0 00-6.51-2.9A6.065 6.065 0 0012 .935a5.998 5.998 0 00-5.058 2.772 6.05 6.05 0 00-2.64.243 6.001 6.001 0 00-3.247 2.63 6.052 6.052 0 00.75 7.24 5.985 5.985 0 00.516 4.91 6.046 6.046 0 006.51 2.9A6.065 6.065 0 0012 23.065a5.998 5.998 0 005.058-2.772 6.05 6.05 0 002.64-.243 6.001 6.001 0 003.247-2.63 6.052 6.052 0 00-.663-7.6z" />
+                        </svg>
+                    </div>
+                    <div class="integration-icon" title="Stripe">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M13.976 9.15c-2.172-.806-3.356-1.426-3.356-2.409 0-.831.683-1.305 1.901-1.305 2.227 0 4.515.858 6.09 1.631l.89-5.494C18.252.975 15.697 0 12.165 0 9.667 0 7.589.654 6.104 1.872 4.56 3.147 3.757 4.992 3.757 7.218c0 4.039 2.467 5.76 6.476 7.219 2.585.92 3.445 1.574 3.445 2.583 0 .98-.84 1.545-2.354 1.545-1.875 0-4.965-.921-6.99-2.109l-.9 5.555C5.175 22.99 8.385 24 11.714 24c2.641 0 4.843-.624 6.328-1.813 1.664-1.305 2.525-3.236 2.525-5.732 0-4.128-2.524-5.851-6.591-7.305z" />
+                        </svg>
+                    </div>
+                    <div class="integration-icon" title="Firebase">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M3.89 15.672L6.255.461A.542.542 0 017.27.288l2.543 4.771zm16.794 3.692l-2.25-14a.54.54 0 00-.919-.295L3.316 19.365l7.856 4.427a1.621 1.621 0 001.588 0zM14.3 7.147l-1.82-3.482a.542.542 0 00-.96 0L3.53 17.984z" />
+                        </svg>
+                    </div>
+                    <div class="integration-icon" title="Vercel">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M24 22.525H0l12-21.05 12 21.05z" />
+                        </svg>
+                    </div>
+                    <div class="integration-icon" title="Figma">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M15.852 8.981h-4.588V0h4.588c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.491-4.49 4.491zM12.735 7.51h3.117c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-3.117V7.51zM8.148 24c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h4.588v4.49c0 2.476-2.013 4.49-4.588 4.49zm-.001-7.509c-1.665 0-3.019 1.355-3.019 3.019s1.354 3.02 3.019 3.02 3.019-1.355 3.019-3.02v-3.019H8.147zM8.148 8.981c-2.476 0-4.49-2.014-4.49-4.49S5.672 0 8.148 0h4.588v8.981H8.148zm-.001-7.51c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h3.117V1.471H8.147zM15.852 24c-2.576 0-4.588-2.014-4.588-4.49v-4.49h4.588c2.476 0 4.49 2.013 4.49 4.49 0 2.476-2.014 4.49-4.49 4.49zm-3.117-7.509v3.019c0 1.665 1.354 3.02 3.019 3.02s3.019-1.355 3.019-3.02-1.355-3.019-3.019-3.019h-3.019zM15.852 15.02h-4.588V6.039h4.588c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.491-4.49 4.491zm-3.117-7.51v6.038h3.117c1.665 0 3.019-1.355 3.019-3.019s-1.354-3.019-3.019-3.019h-3.117z" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="social-proof">
+        <div class="container">
+            <p class="social-proof-text">
+                Trusted by <span class="highlight">500K+</span> builders in <span class="highlight">180+</span>
+                countries
+            </p>
+            <div class="logo-carousel">
+                <div class="logo-track">
+                    <div class="company-logo">TechCorp</div>
+                    <div class="company-logo">StartupX</div>
+                    <div class="company-logo">CloudFlow</div>
+                    <div class="company-logo">DataSync</div>
+                    <div class="company-logo">AppLabs</div>
+                    <div class="company-logo">DevStudio</div>
+                    <div class="company-logo">CodeBase</div>
+                    <div class="company-logo">InnovateTech</div>
+                    <!-- Duplicates for seamless loop -->
+                    <div class="company-logo">TechCorp</div>
+                    <div class="company-logo">StartupX</div>
+                    <div class="company-logo">CloudFlow</div>
+                    <div class="company-logo">DataSync</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">How <span class="gradient-text">Nova</span> Works</h2>
+                <p class="section-subtitle">From idea to production in four simple steps</p>
+            </div>
+
+            <!-- Feature Tabs -->
+            <div class="feature-tabs">
+                <button class="feature-tab active" data-tab="vision">
+                    <span class="tab-number">01</span>
+                    <span class="tab-text">One Vision</span>
+                </button>
+                <button class="feature-tab" data-tab="backend">
+                    <span class="tab-number">02</span>
+                    <span class="tab-text">Backend</span>
+                </button>
+                <button class="feature-tab" data-tab="deploy">
+                    <span class="tab-number">03</span>
+                    <span class="tab-text">Deploy</span>
+                </button>
+                <button class="feature-tab" data-tab="templates">
+                    <span class="tab-number">04</span>
+                    <span class="tab-text">Templates</span>
+                </button>
+            </div>
+
+            <!-- Feature Content -->
+            <div class="feature-content">
+                <!-- Vision Panel -->
+                <div class="feature-panel active" id="panel-vision">
+                    <div class="feature-info">
+                        <h3 class="feature-title">One Vision. Complete App.</h3>
+                        <p class="feature-description">
+                            Describe your idea once and get a complete full-stack application. No endless prompts, no
+                            page-by-page building. Just your vision, instantly realized.
+                        </p>
+                        <ul class="feature-list">
+                            <li>
+                                <span class="list-number">1.1</span>
+                                <span>Deep market research for your idea</span>
+                            </li>
+                            <li>
+                                <span class="list-number">1.2</span>
+                                <span>Contextualizes features based on your needs</span>
+                            </li>
+                            <li>
+                                <span class="list-number">1.3</span>
+                                <span>Designs optimal UI/UX automatically</span>
+                            </li>
+                            <li>
+                                <span class="list-number">1.4</span>
+                                <span>Writes SEO-optimized copy</span>
+                            </li>
+                            <li>
+                                <span class="list-number">1.5</span>
+                                <span>Generates high-quality, clean code</span>
+                            </li>
+                        </ul>
+                        <a href="signup.html" class="btn btn-primary btn-lg">Get Started for Free</a>
+                    </div>
+                    <div class="feature-visual">
+                        <div class="visual-card">
+                            <div class="visual-header">
+                                <div class="visual-dots">
+                                    <span></span><span></span><span></span>
+                                </div>
+                            </div>
+                            <div class="visual-content">
+                                <div class="code-line"><span class="code-comment">// Your vision becomes reality</span>
+                                </div>
+                                <div class="code-line"><span class="code-keyword">const</span> app = <span
+                                        class="code-function">nova</span>.<span class="code-method">generate</span>({
+                                </div>
+                                <div class="code-line"> idea: <span class="code-string">"fitness app"</span>,</div>
+                                <div class="code-line"> features: [<span class="code-string">"workouts"</span>, <span
+                                        class="code-string">"tracking"</span>]</div>
+                                <div class="code-line">});</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend Panel -->
+                <div class="feature-panel" id="panel-backend">
+                    <div class="feature-info">
+                        <h3 class="feature-title">Backend. Already Ready.</h3>
+                        <p class="feature-description">
+                            Your application comes with a complete backend infrastructure. Database, authentication,
+                            APIs - everything configured and ready to scale.
+                        </p>
+                        <ul class="feature-list">
+                            <li>
+                                <span class="list-number">2.1</span>
+                                <span>Database schemas auto-generated</span>
+                            </li>
+                            <li>
+                                <span class="list-number">2.2</span>
+                                <span>Authentication & security configured</span>
+                            </li>
+                            <li>
+                                <span class="list-number">2.3</span>
+                                <span>API endpoints created automatically</span>
+                            </li>
+                            <li>
+                                <span class="list-number">2.4</span>
+                                <span>Payment gateway integration ready</span>
+                            </li>
+                            <li>
+                                <span class="list-number">2.5</span>
+                                <span>Cloud infrastructure provisioned</span>
+                            </li>
+                        </ul>
+                        <button class="btn btn-secondary">See it in action →</button>
+                    </div>
+                    <div class="feature-visual">
+                        <div class="visual-card backend-visual">
+                            <div class="backend-item">
+                                <div class="backend-icon">🗄️</div>
+                                <span>Database</span>
+                            </div>
+                            <div class="backend-item">
+                                <div class="backend-icon">🔐</div>
+                                <span>Auth</span>
+                            </div>
+                            <div class="backend-item">
+                                <div class="backend-icon">⚡</div>
+                                <span>APIs</span>
+                            </div>
+                            <div class="backend-item">
+                                <div class="backend-icon">💳</div>
+                                <span>Payments</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deploy Panel -->
+                <div class="feature-panel" id="panel-deploy">
+                    <div class="feature-info">
+                        <h3 class="feature-title">Deploy. Instantly.</h3>
+                        <p class="feature-description">
+                            From idea to live application in minutes. Our deployment pipeline handles optimization,
+                            configuration, and hosting automatically.
+                        </p>
+                        <ul class="feature-list">
+                            <li>
+                                <span class="list-number">3.1</span>
+                                <span>Code optimization & bundling</span>
+                            </li>
+                            <li>
+                                <span class="list-number">3.2</span>
+                                <span>Sync with GitHub automatically</span>
+                            </li>
+                            <li>
+                                <span class="list-number">3.3</span>
+                                <span>Deploy to Netlify, Vercel, or custom domain</span>
+                            </li>
+                            <li>
+                                <span class="list-number">3.4</span>
+                                <span>Mobile apps ready for your device</span>
+                            </li>
+                            <li>
+                                <span class="list-number">3.5</span>
+                                <span>You own the code - clean & functional</span>
+                            </li>
+                        </ul>
+                        <button class="btn btn-secondary">Launch now →</button>
+                    </div>
+                    <div class="feature-visual">
+                        <div class="visual-card deploy-visual">
+                            <div class="deploy-progress">
+                                <div class="deploy-step completed">
+                                    <span class="step-icon">✓</span>
+                                    <span>Build</span>
+                                </div>
+                                <div class="deploy-line"></div>
+                                <div class="deploy-step completed">
+                                    <span class="step-icon">✓</span>
+                                    <span>Test</span>
+                                </div>
+                                <div class="deploy-line"></div>
+                                <div class="deploy-step active">
+                                    <span class="step-icon">🚀</span>
+                                    <span>Deploy</span>
+                                </div>
+                            </div>
+                            <div class="deploy-url">
+                                <span class="url-label">Live at:</span>
+                                <span class="url-text">yourapp.nova.ai</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Templates Panel -->
+                <div class="feature-panel" id="panel-templates">
+                    <div class="feature-info">
+                        <h3 class="feature-title">Templates. Jump Start.</h3>
+                        <p class="feature-description">
+                            Start with expertly crafted templates and customize them to your needs. Reduce development
+                            time by up to 80%.
+                        </p>
+                        <div class="template-categories">
+                            <span class="template-cat">Landing Page</span>
+                            <span class="template-cat">Web App</span>
+                            <span class="template-cat">Mobile App</span>
+                            <span class="template-cat">Dashboard</span>
+                            <span class="template-cat">E-commerce</span>
+                            <span class="template-cat">SaaS</span>
+                        </div>
+                        <button class="btn btn-secondary">Explore templates →</button>
+                    </div>
+                    <div class="feature-visual">
+                        <div class="templates-grid">
+                            <div class="template-card">
+                                <div class="template-preview saas-preview"></div>
+                                <span>SaaS Dashboard</span>
+                            </div>
+                            <div class="template-card">
+                                <div class="template-preview ecommerce-preview"></div>
+                                <span>E-commerce</span>
+                            </div>
+                            <div class="template-card">
+                                <div class="template-preview portfolio-preview"></div>
+                                <span>Portfolio</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Templates Section -->
+    <section class="templates-section" id="templates">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Start with <span class="gradient-text">Templates</span></h2>
+                <p class="section-subtitle">Jump-start your project with expertly crafted, production-ready templates
+                </p>
+            </div>
+
+            <div class="templates-showcase">
+                <div class="template-showcase-card">
+                    <div class="template-showcase-preview saas-preview"></div>
+                    <div class="template-showcase-info">
+                        <h4>SaaS Dashboard</h4>
+                        <p>Analytics, user management, billing</p>
+                        <span class="template-tag">Popular</span>
+                    </div>
+                </div>
+                <div class="template-showcase-card">
+                    <div class="template-showcase-preview ecommerce-preview"></div>
+                    <div class="template-showcase-info">
+                        <h4>E-commerce Store</h4>
+                        <p>Products, cart, checkout, payments</p>
+                        <span class="template-tag">New</span>
+                    </div>
+                </div>
+                <div class="template-showcase-card">
+                    <div class="template-showcase-preview landing-preview"></div>
+                    <div class="template-showcase-info">
+                        <h4>Landing Page</h4>
+                        <p>Hero, features, testimonials, CTA</p>
+                        <span class="template-tag">Starter</span>
+                    </div>
+                </div>
+                <div class="template-showcase-card">
+                    <div class="template-showcase-preview mobile-preview"></div>
+                    <div class="template-showcase-info">
+                        <h4>Mobile App</h4>
+                        <p>iOS & Android ready with Flutter</p>
+                        <span class="template-tag">Premium</span>
+                    </div>
+                </div>
+                <div class="template-showcase-card">
+                    <div class="template-showcase-preview portfolio-preview"></div>
+                    <div class="template-showcase-info">
+                        <h4>Portfolio</h4>
+                        <p>Projects, skills, contact form</p>
+                        <span class="template-tag">Free</span>
+                    </div>
+                </div>
+                <div class="template-showcase-card">
+                    <div class="template-showcase-preview blog-preview"></div>
+                    <div class="template-showcase-info">
+                        <h4>Blog Platform</h4>
+                        <p>Posts, categories, comments, SEO</p>
+                        <span class="template-tag">Popular</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="templates-cta">
+                <a href="templates.html" class="btn btn-secondary">View All Templates →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Builders <span class="gradient-text">Say</span></h2>
+                <p class="section-subtitle">Join thousands of happy creators worldwide</p>
+            </div>
+
+            <div class="testimonials-wrapper">
+                <!-- Row 1 - scrolls left -->
+                <div class="testimonial-track track-left">
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"I built my entire SaaS in one afternoon. This is absolutely
+                            game-changing for solo founders."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">SK</div>
+                            <div class="author-info">
+                                <span class="author-name">Sarah K.</span>
+                                <span class="author-title">Founder, StartupXYZ</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"The code quality is production-ready. I was skeptical at first but
+                            Nova delivered beyond expectations."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">MR</div>
+                            <div class="author-info">
+                                <span class="author-name">Mike R.</span>
+                                <span class="author-title">Senior Developer</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"Finally, a no-code tool that actually produces professional
+                            results. The UI/UX it generates is stunning."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">AL</div>
+                            <div class="author-info">
+                                <span class="author-name">Alex L.</span>
+                                <span class="author-title">Product Designer</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"Deployed 3 client projects this week alone. Nova has 10x'd my
+                            agency's productivity."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">JD</div>
+                            <div class="author-info">
+                                <span class="author-name">James D.</span>
+                                <span class="author-title">Agency Owner</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"The backend generation is incredible. Database, auth, APIs - all
+                            configured perfectly out of the box."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">LP</div>
+                            <div class="author-info">
+                                <span class="author-name">Lisa P.</span>
+                                <span class="author-title">Full Stack Dev</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Duplicates for seamless loop -->
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"I built my entire SaaS in one afternoon. This is absolutely
+                            game-changing for solo founders."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">SK</div>
+                            <div class="author-info">
+                                <span class="author-name">Sarah K.</span>
+                                <span class="author-title">Founder, StartupXYZ</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"The code quality is production-ready. I was skeptical at first but
+                            Nova delivered beyond expectations."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">MR</div>
+                            <div class="author-info">
+                                <span class="author-name">Mike R.</span>
+                                <span class="author-title">Senior Developer</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"Finally, a no-code tool that actually produces professional
+                            results. The UI/UX it generates is stunning."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">AL</div>
+                            <div class="author-info">
+                                <span class="author-name">Alex L.</span>
+                                <span class="author-title">Product Designer</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 2 - scrolls right -->
+                <div class="testimonial-track track-right">
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"Mobile app development has never been easier. Built and deployed my
+                            fitness app in under an hour!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">TC</div>
+                            <div class="author-info">
+                                <span class="author-name">Tom C.</span>
+                                <span class="author-title">Entrepreneur</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"As a designer, I love that Nova understands modern UI trends. The
+                            glassmorphism effects are chef's kiss 🤌"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">EN</div>
+                            <div class="author-info">
+                                <span class="author-name">Emma N.</span>
+                                <span class="author-title">UI Designer</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"Replaced our entire dev team's prototyping workflow. What took days
+                            now takes minutes."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">RK</div>
+                            <div class="author-info">
+                                <span class="author-name">Ryan K.</span>
+                                <span class="author-title">Tech Lead</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"The one-shot prompting is revolutionary. Other tools need pages of
+                            instructions, Nova just gets it."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">MW</div>
+                            <div class="author-info">
+                                <span class="author-name">Maya W.</span>
+                                <span class="author-title">Product Manager</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"Best investment I made this year. Already launched 5 micro-SaaS
+                            products using Nova."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">DH</div>
+                            <div class="author-info">
+                                <span class="author-name">David H.</span>
+                                <span class="author-title">Indie Hacker</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Duplicates for seamless loop -->
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"Mobile app development has never been easier. Built and deployed my
+                            fitness app in under an hour!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">TC</div>
+                            <div class="author-info">
+                                <span class="author-name">Tom C.</span>
+                                <span class="author-title">Entrepreneur</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"As a designer, I love that Nova understands modern UI trends. The
+                            glassmorphism effects are chef's kiss 🤌"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">EN</div>
+                            <div class="author-info">
+                                <span class="author-name">Emma N.</span>
+                                <span class="author-title">UI Designer</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"Replaced our entire dev team's prototyping workflow. What took days
+                            now takes minutes."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">RK</div>
+                            <div class="author-info">
+                                <span class="author-name">Ryan K.</span>
+                                <span class="author-title">Tech Lead</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+                <p class="section-subtitle">Everything you need to know about Nova AI</p>
+            </div>
+
+            <div class="faq-list">
+                <a href="signup.html" class="btn btn-primary main-cta">
+                    Start Building Free
+                    <span class="btn-icon">→</span>
+                </a>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What is Nova AI?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Nova AI is an advanced AI-powered platform that transforms your ideas into production-ready
+                            applications. Simply describe what you want to build in plain English, and Nova generates
+                            complete full-stack applications with frontend, backend, database, and deployment - all in
+                            minutes.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How is Nova different from other AI builders?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Unlike other platforms that require multiple prompts for each page or feature, Nova uses
+                            "one-shot" generation. Describe your complete vision once, and Nova builds everything - from
+                            UI design to backend infrastructure. It's like having an entire product team that reads your
+                            mind.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What can I build with Nova?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>You can build virtually anything: SaaS applications, e-commerce stores, mobile apps,
+                            dashboards, landing pages, internal tools, portfolios, blogs, and more. Nova supports web
+                            apps, mobile apps (iOS & Android), and progressive web apps.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What frameworks and technologies are supported?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Nova supports popular frameworks including React, Next.js, Vue, Flutter, and vanilla
+                            HTML/CSS/JavaScript. For backend, we integrate with Supabase, Firebase, and custom APIs.
+                            Deployment options include Vercel, Netlify, and custom domains.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do I own the code?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely! You have complete ownership of all code generated by Nova. Export it, modify it,
+                            host it anywhere - it's yours. The code is clean, well-documented, and production-ready.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Is Nova only for developers?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Not at all! Nova is designed for everyone - entrepreneurs, designers, product managers, and
+                            yes, developers too. No coding experience required. If you can describe your idea, Nova can
+                            build it.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Is my data secure?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Security is our top priority. All data is encrypted in transit and at rest. We follow
+                            industry best practices for security and compliance. Your projects and data remain private
+                            and secure.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-cta">
+                <h3>Still have questions?</h3>
+                <p>Check our <a href="#">documentation</a>, watch <a href="#">tutorials</a>, or join our <a
+                        href="#">community</a>.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2 class="cta-title">Start Building <span class="gradient-text">Now</span></h2>
+            <p class="cta-subtitle">Production-ready apps in minutes, not months.</p>
+
+            <div class="cta-prompt">
+                <div class="prompt-box">
+                    <textarea class="prompt-input" placeholder="What will you build today?"></textarea>
+                    <div class="prompt-actions">
+                        <button class="btn btn-primary prompt-submit">
+                            <span>Generate</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">✦</span>
+                        <span class="logo-text">Nova<span class="logo-badge">AI</span></span>
+                    </a>
+                    <p class="footer-tagline">Transform ideas into reality.</p>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Product</h4>
+                        <a href="#features">Features</a>
+                        <a href="#templates">Templates</a>
+                        <a href="#">Integrations</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <a href="documentation.html">Documentation</a>
+                        <a href="tutorials.html">Tutorials</a>
+                        <a href="#">Blog</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <a href="#">About</a>
+                        <a href="#">Careers</a>
+                        <a href="#">Contact</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="YouTube">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="X (Twitter)">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Discord">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M20.317 4.37a19.791 19.791 0 00-4.885-1.515.074.074 0 00-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 00-5.487 0 12.64 12.64 0 00-.617-1.25.077.077 0 00-.079-.037A19.736 19.736 0 003.677 4.37a.07.07 0 00-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 00.031.057 19.9 19.9 0 005.993 3.03.078.078 0 00.084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 00-.041-.106 13.107 13.107 0 01-1.872-.892.077.077 0 01-.008-.128 10.2 10.2 0 00.372-.292.074.074 0 01.077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 01.078.01c.12.098.246.198.373.292a.077.077 0 01-.006.127 12.299 12.299 0 01-1.873.892.077.077 0 00-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 00.084.028 19.839 19.839 0 006.002-3.03.077.077 0 00.032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 00-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z" />
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Instagram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z" />
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="footer-legal">
+                    <span>© 2025 Nova AI. All rights reserved.</span>
+                    <a href="#">Terms</a>
+                    <a href="#">Privacy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- PWA Install Prompt -->
+    <div class="install-prompt" id="installPrompt">
+        <div class="install-content">
+            <span class="install-icon">✦</span>
+            <div class="install-text">
+                <strong>Install Nova AI</strong>
+                <span>Add to your home screen for quick access</span>
+            </div>
+            <button class="btn btn-primary install-btn" id="installBtn">Install</button>
+            <button class="install-close" id="installClose">×</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
